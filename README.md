@@ -1,10 +1,21 @@
 # wblot
 
-A simple web-based western blotting tool.
+Web-based Western blot image analyser.
 
-## dev tools
+## Usage
 
 ```bash
-npm init vite@latest .
-
+npm install
+npm run dev
 ```
+
+Vite starts the app in development mode. `npm run build` produces `dist/`, and `npm run deploy` publishes it to GitHub Pages.
+
+## Layout
+
+- `src/` — analyser UI and image processing
+- `test/` — tests
+
+## License
+
+MIT
